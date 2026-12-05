@@ -6,4 +6,4 @@ Read the documentation via `cargo doc --open --no-deps` or on [docs.rs](https://
 
 ## Minimum Supported Rust Version
 
-This is currently `1.63`, and it is considered a breaking change to increase.
+This is currently `1.71`, and it is considered a breaking change to increase.

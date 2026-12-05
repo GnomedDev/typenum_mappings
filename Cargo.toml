@@ -1,9 +1,9 @@
 [package]
 name = "typenum_mappings"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "MIT"
-rust-version = "1.63"
+rust-version = "1.71"
 repository = "https://github.com/GnomedDev/typenum_mappings"
 description = "A proc-macro to generate mappings from typenum's `UInt` types to your own type."
 categories = ["development-tools"]
@@ -18,9 +18,9 @@ quote = "1.0.36"
 to-arraystring = "0.2.0"
 
 [dependencies.syn]
-version = "2.0.66"
+version = "3.0.10"
 default-features = false
-features = ["parsing", "printing", "full", "extra-traits", "proc-macro"]
+features = ["parsing", "printing", "derive", "proc-macro"]
 
 [dev-dependencies]
 typenum = { version = "1.17.0", features = ["const-generics"] }

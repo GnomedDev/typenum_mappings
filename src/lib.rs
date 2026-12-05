@@ -56,7 +56,7 @@
 //!
 //! ## Minimum Supported Rust Version
 //!
-//! This is currently `1.63`, and it is considered a breaking change to increase.
+//! This is currently `1.71`, and it is considered a breaking change to increase.
 
 #![warn(clippy::pedantic, rust_2018_idioms)]
 
@@ -119,7 +119,6 @@ impl syn::parse::Parse for RestGenerics {
     }
 }
 
-#[derive(Debug)]
 struct Arguments {
     index: syn::Ident,
     index_ty: syn::Type,
